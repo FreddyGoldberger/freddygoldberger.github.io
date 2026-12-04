@@ -236,6 +236,7 @@ ul.pix li::before { content: ""; position: absolute; left: 2px; top: 0.6em; widt
 .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-content: start; }
 .stat { background: var(--muted); border: 2px solid var(--border); padding: 16px 12px; text-align: center; }
 .stat strong { display: block; font-family: var(--font-heading); font-size: 18px; color: var(--yellow); margin-bottom: 8px; }
+.stat strong .arw { display: inline; color: inherit; font-family: system-ui, sans-serif; font-size: 1.5em; line-height: 0; margin: 0 .1em; position: relative; top: -.08em; } /* pixel font has no arrow glyph */
 .stat span { color: var(--text-dim); font-size: 18px; line-height: 1.2; display: block; }
 
 /* projects */
