@@ -2,26 +2,8 @@
    Visual style inspired by the self.cv "8bit" template (palette + Press Start 2P / VT323). */
 
 /* Theme tokens. --pink = primary accent, --cyan = secondary accent, --yellow = markers
-   (names kept from the original purple theme). */
-:root, [data-theme="purple"] {
-  --bg: #120a20;
-  --surface: #1e122e;
-  --muted: #241538;
-  --muted-alt: #311c4a;
-  --border: #572d78;
-  --text: #f8f7ff;
-  --text-dim: rgba(248, 247, 255, 0.72);
-  --pink: #ff3c92;
-  --cyan: #40f4ff;
-  --yellow: #f8f26b;
-  --tire: #8a6bb8;
-  --grid: rgba(248, 247, 255, 0.024);
-  --header-bg: rgba(18, 10, 32, 0.94);
-  --overlay: rgba(18, 10, 32, 0.88);
-  --shadow-soft: 3px 3px 0 0 rgba(87, 45, 120, 0.5);
-  --h1-shadow: 4px 4px 0 var(--border);
-}
-[data-theme="steel"] {
+   (names kept from the original purple theme). Steel is the default. */
+:root, [data-theme="steel"] {
   --bg: #0b1620;
   --surface: #10212e;
   --muted: #163041;
@@ -38,6 +20,24 @@
   --overlay: rgba(11, 22, 32, 0.88);
   --shadow-soft: 3px 3px 0 0 var(--border);
   --h1-shadow: 1px 1px 0 #0d6f80, 2px 2px 0 #0d6f80, 3px 3px 0 #0d6f80, 4px 4px 0 #0a4f5c, 5px 5px 0 #0a4f5c;
+}
+[data-theme="purple"] {
+  --bg: #120a20;
+  --surface: #1e122e;
+  --muted: #241538;
+  --muted-alt: #311c4a;
+  --border: #572d78;
+  --text: #f8f7ff;
+  --text-dim: rgba(248, 247, 255, 0.72);
+  --pink: #ff3c92;
+  --cyan: #40f4ff;
+  --yellow: #f8f26b;
+  --tire: #8a6bb8;
+  --grid: rgba(248, 247, 255, 0.024);
+  --header-bg: rgba(18, 10, 32, 0.94);
+  --overlay: rgba(18, 10, 32, 0.88);
+  --shadow-soft: 3px 3px 0 0 rgba(87, 45, 120, 0.5);
+  --h1-shadow: 4px 4px 0 var(--border);
 }
 [data-theme="gunmetal"] {
   --bg: #111418;

@@ -36,7 +36,7 @@ document.getElementById('yr').textContent = new Date().getFullYear();
 
 // Theme switcher
 const themeSelect = document.getElementById('theme-select');
-themeSelect.value = document.documentElement.getAttribute('data-theme') || 'purple';
+themeSelect.value = document.documentElement.getAttribute('data-theme') || 'steel';
 themeSelect.addEventListener('change', () => {
   document.documentElement.setAttribute('data-theme', themeSelect.value);
   try { localStorage.setItem('theme', themeSelect.value); } catch (e) {}
